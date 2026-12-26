@@ -1,6 +1,10 @@
-# Spreadle AI Commit Writer
+# Code Cop for VS Code
 
 Spreadle AI Commit Writer writes Conventional Commit messages from your Git changes directly inside VS Code's Source Control view.
+
+The extension is published as **Code Cop**. The source in this repository uses the Spreadle AI Commit Writer name.
+
+[Install Code Cop from the VS Code Marketplace](https://marketplace.visualstudio.com/items?itemName=spreadle.spreadle-ai-commit-gen)
 
 ## Features
 
